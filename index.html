@@ -6916,10 +6916,16 @@ window.GD_GAMES.push({ id:"fruit", ico:"🍉", desc:"Chém hoa quả · đồ ă
 #tmF1 .f1-zoom button{width:48px;height:48px;border-radius:50%;border:2px solid #b7a3e3;background:#fff;color:#2b1b66;font-size:28px;line-height:1;cursor:pointer}
 #tmF1 canvas{width:100%;height:100%;display:block;touch-action:none}
 @media (max-height:560px){#tm-ov #tmMaps button{width:min(21vw,150px);padding:10px 4px}#tmF1{height:50vh;min-height:150px}}
+#tmHouse{position:relative;width:min(96vw,920px);height:min(60vh,580px);min-height:200px;border-radius:26px;overflow:hidden;touch-action:none;user-select:none;cursor:grab;background:linear-gradient(#8ecbff,#e8f6ff)}
+#tmHouse canvas{width:100%;height:100%;display:block;touch-action:none}
+#tmHouse .f1-zoom{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:8px}
+#tmHouse .f1-zoom button{width:44px;height:44px;border-radius:50%;border:2px solid #b7a3e3;background:#fff;color:#2b1b66;font-size:24px;cursor:pointer}
+#tmHouse[hidden]{display:none}
 &lt;/style&gt;
 &lt;div class="tm" id="tm-ov" hidden&gt;&lt;button type="button" id="tmHome" aria-label="Quay lại"&gt;🏠&lt;/button&gt;&lt;div id="tmTime" hidden&gt;&lt;/div&gt;
-  &lt;div id="tmMaps"&gt;&lt;button type="button" data-map="rubik"&gt;&lt;span&gt;🧊&lt;/span&gt;Map 1&lt;small&gt;Tô Rubik&lt;/small&gt;&lt;/button&gt;&lt;button type="button" data-map="rain"&gt;&lt;span&gt;🌈&lt;/span&gt;Map 2&lt;small&gt;Cầu vồng&lt;/small&gt;&lt;/button&gt;&lt;button type="button" data-map="f1"&gt;&lt;span&gt;🏎️&lt;/span&gt;Map 3&lt;small&gt;Xe đua F1 3D&lt;/small&gt;&lt;/button&gt;&lt;/div&gt;&lt;div class="tm-bar"&gt;&lt;span id="tmHearts" aria-live="polite"&gt;&lt;/span&gt;&lt;span id="tmDots" aria-live="polite"&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;div id="tmMaps"&gt;&lt;button type="button" data-map="rubik"&gt;&lt;span&gt;🧊&lt;/span&gt;Map 1&lt;small&gt;Tô Rubik&lt;/small&gt;&lt;/button&gt;&lt;button type="button" data-map="rain"&gt;&lt;span&gt;🌈&lt;/span&gt;Map 2&lt;small&gt;Cầu vồng&lt;/small&gt;&lt;/button&gt;&lt;button type="button" data-map="f1"&gt;&lt;span&gt;🏎️&lt;/span&gt;Map 3&lt;small&gt;Xe đua F1 3D&lt;/small&gt;&lt;/button&gt;&lt;button type="button" data-map="house"&gt;&lt;span&gt;🏠&lt;/span&gt;Map 4&lt;small&gt;Ngôi nhà 3D&lt;/small&gt;&lt;/button&gt;&lt;/div&gt;&lt;div class="tm-bar"&gt;&lt;span id="tmHearts" aria-live="polite"&gt;&lt;/span&gt;&lt;span id="tmDots" aria-live="polite"&gt;&lt;/span&gt;&lt;/div&gt;
   &lt;div id="tmRain" hidden&gt;&lt;svg viewBox="0 0 440 232" aria-label="Cầu vồng để tô màu"&gt;&lt;g class="tm-arc" role="button" tabindex="0"&gt;&lt;path class="o" d="M20 220A200 200 0 0 1 420 220"/&gt;&lt;path class="c" d="M20 220A200 200 0 0 1 420 220"/&gt;&lt;text x="220" y="26"&gt;🔊&lt;/text&gt;&lt;/g&gt;&lt;g class="tm-arc" role="button" tabindex="0"&gt;&lt;path class="o" d="M46 220A174 174 0 0 1 394 220"/&gt;&lt;path class="c" d="M46 220A174 174 0 0 1 394 220"/&gt;&lt;text x="220" y="52"&gt;🔊&lt;/text&gt;&lt;/g&gt;&lt;g class="tm-arc" role="button" tabindex="0"&gt;&lt;path class="o" d="M72 220A148 148 0 0 1 368 220"/&gt;&lt;path class="c" d="M72 220A148 148 0 0 1 368 220"/&gt;&lt;text x="220" y="78"&gt;🔊&lt;/text&gt;&lt;/g&gt;&lt;g class="tm-arc" role="button" tabindex="0"&gt;&lt;path class="o" d="M98 220A122 122 0 0 1 342 220"/&gt;&lt;path class="c" d="M98 220A122 122 0 0 1 342 220"/&gt;&lt;text x="220" y="104"&gt;🔊&lt;/text&gt;&lt;/g&gt;&lt;g class="tm-arc" role="button" tabindex="0"&gt;&lt;path class="o" d="M124 220A96 96 0 0 1 316 220"/&gt;&lt;path class="c" d="M124 220A96 96 0 0 1 316 220"/&gt;&lt;text x="220" y="130"&gt;🔊&lt;/text&gt;&lt;/g&gt;&lt;g class="tm-arc" role="button" tabindex="0"&gt;&lt;path class="o" d="M150 220A70 70 0 0 1 290 220"/&gt;&lt;path class="c" d="M150 220A70 70 0 0 1 290 220"/&gt;&lt;text x="220" y="156"&gt;🔊&lt;/text&gt;&lt;/g&gt;&lt;g class="tm-arc" role="button" tabindex="0"&gt;&lt;path class="o" d="M176 220A44 44 0 0 1 264 220"/&gt;&lt;path class="c" d="M176 220A44 44 0 0 1 264 220"/&gt;&lt;text x="220" y="182"&gt;🔊&lt;/text&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/div&gt;&lt;div id="tmF1" hidden aria-label="Xe đua 3D để tô màu"&gt;&lt;/div&gt;&lt;div class="cube-stage" id="cubeStage" aria-label="Khối Rubik để tô màu"&gt;&lt;div class="rubik-cube" id="rubikCube"&gt;&lt;div class="cube-face front" role="button" tabindex="0"&gt;&lt;span&gt;🔊&lt;/span&gt;&lt;/div&gt;&lt;div class="cube-face back" role="button" tabindex="0"&gt;&lt;span&gt;🔊&lt;/span&gt;&lt;/div&gt;&lt;div class="cube-face right" role="button" tabindex="0"&gt;&lt;span&gt;🔊&lt;/span&gt;&lt;/div&gt;&lt;div class="cube-face left" role="button" tabindex="0"&gt;&lt;span&gt;🔊&lt;/span&gt;&lt;/div&gt;&lt;div class="cube-face top" role="button" tabindex="0"&gt;&lt;span&gt;🔊&lt;/span&gt;&lt;/div&gt;&lt;div class="cube-face bottom" role="button" tabindex="0"&gt;&lt;span&gt;🔊&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div id="tmHouse" hidden&gt;&lt;/div&gt;
   &lt;div class="tm-msg" id="tmMsg" aria-live="polite"&gt;&lt;/div&gt;
   &lt;div class="tm-pal" id="tmPal"&gt;&lt;/div&gt;
   &lt;button type="button" class="tm-again" id="tmAgain" hidden&gt;↻ Chơi lại&lt;/button&gt;
@@ -7264,6 +7270,85 @@ return {
 })();
 &lt;/script&gt;
 &lt;script&gt;
+/* MAP 4: NGÔI NHÀ 3D */
+window.HOUSE=(function(){
+var T,R,scene,cam,box,root,V,onPick,raf=0,ready=false,yaw=-.5,pitch=.33,zoom=1,drag=false;
+var IDS=['roof','wall','door','shutter','chimney','fence','tree','mail','flower'];
+var P=IDS.map(function(){var p={f1:true,color:'',on:false,mats:[],at:[]};
+ p.classList={add:function(){p.on=true},remove:function(){p.on=false},toggle:function(n,v){p.on=v===undefined?!p.on:!!v},contains:function(){return p.on}};
+ p.fill=function(c){p.color=c||'';p.mats.forEach(function(m){m.color.set(p.color||'#bcb7ae').convertSRGBToLinear()})};return p});
+function tex(draw,rx,ry){var c=document.createElement('canvas');c.width=c.height=256;draw(c.getContext('2d'));var t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(rx||1,ry||1);t.anisotropy=8;return t}
+function noise(g,base,n,a){g.fillStyle=base;g.fillRect(0,0,256,256);for(var i=0;i&lt;n;i++){g.fillStyle=Math.random()&lt;.5?'rgba(0,0,0,'+a+')':'rgba(255,255,255,'+a+')';g.fillRect(Math.random()*256,Math.random()*256,3,3)}}
+function brick(g){noise(g,'#a9a5a0',900,.15);for(var r=0;r&lt;8;r++)for(var i=-1;i&lt;4;i++){var v=225+Math.random()*30|0;g.fillStyle='rgb('+v+','+v+','+v+')';g.fillRect(i*64+(r%2)*32+2,r*32+2,60,28)}}
+function tile(g){g.fillStyle='#fff';g.fillRect(0,0,256,256);for(var r=0;r&lt;8;r++)for(var i=-1;i&lt;8;i++){var x=i*32+(r%2)*16,y=r*32,gr=g.createLinearGradient(0,y,0,y+32);gr.addColorStop(0,'#777');gr.addColorStop(.35,'#ddd');gr.addColorStop(1,'#fff');g.fillStyle=gr;g.fillRect(x,y,31,32);g.fillStyle='#555';g.fillRect(x+31,y,2,32);g.fillRect(x,y+30,32,2)}}
+function wood(g){noise(g,'#eee',1200,.1);for(var x=0;x&lt;256;x+=43){g.fillStyle='#777';g.fillRect(x,0,3,256);for(var i=0;i&lt;5;i++){g.fillStyle='rgba(0,0,0,.12)';g.fillRect(x+8+Math.random()*30,0,1.5,256)}}}
+function std(o){return new T.MeshStandardMaterial(Object.assign({roughness:.8},o))}
+function paint(k,o){var m=std(Object.assign({color:'#bcb7ae',side:T.DoubleSide},o));P[k].mats.push(m);return m}
+function add(g,m,x,y,z,k){var o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;if(k!==undefined)o.userData.part=k;root.add(o);return o}
+function B(w,h,d,m,x,y,z,k){return add(new T.BoxGeometry(w,h,d),m,x,y,z,k)}
+function S(r,m,x,y,z,k){return add(new T.IcosahedronGeometry(r,2),m,x,y,z,k)}
+function build(){
+ var white=std({color:'#fdfbf5',roughness:.5}),glass=std({color:'#24435e',roughness:.08,metalness:.6}),gold=std({color:'#d4a63a',metalness:.9,roughness:.3}),stone=std({map:tex(function(g){noise(g,'#b9b2a6',2500,.18)})}),brown=std({map:tex(wood),color:'#6b4a2e'});
+ add(new T.CylinderGeometry(5.4,5.4,.2,64),std({map:tex(function(g){noise(g,'#5f9a3c',7000,.2)},5,5)}),0,-.1,0);
+ var wall=paint(1,{map:tex(brick,3,2)});B(4,2.4,3,wall,0,1.2,0,1);
+ var tri=new T.Shape();tri.moveTo(-1.5,0);tri.lineTo(1.5,0);tri.lineTo(0,1.35);
+ var gm=paint(1,{map:tex(brick,.75,.8)});[-2,2].forEach(function(x){add(new T.ShapeGeometry(tri),gm,x,2.4,0,1).rotation.y=Math.PI/2});
+ var roof=paint(0,{map:tex(tile,3,1.6),roughness:.6}),a=Math.atan2(1.35,1.5);
+ [1,-1].forEach(function(k){B(4.6,.12,2.4,roof,0,3.15-.0,k*.82,0).rotation.x=k*a});
+ B(4.65,.14,.18,roof,0,3.89,0,0);
+ var ch=paint(4,{map:tex(brick,.6,1)});B(.5,1.2,.5,ch,1.2,3.6,-.6,4);B(.64,.12,.64,stone,1.2,4.24,-.6);
+ B(1,1.62,.06,white,0,.81,1.52);B(.82,1.5,.08,paint(2,{map:tex(wood),roughness:.5}),0,.75,1.55,2);S(.05,gold,.27,.75,1.63);B(1.3,.14,.5,stone,0,.07,1.75);
+ function win(x,z,ry){var g=new T.Group();g.position.set(x,1.35,z);g.rotation.y=ry;root.add(g);
+  var sh=paint(3,{map:tex(wood),roughness:.5});
+  [[.82,.92,.05,white,0,0],[.7,.8,.07,glass,0,0],[.04,.8,.09,white,0,0],[.7,.04,.09,white,0,0],[.94,.08,.18,white,0,-.49],[.3,.92,.08,sh,-.58,0],[.3,.92,.08,sh,.58,0]].forEach(function(q){var o=B(q[0],q[1],q[2],q[3],q[4],q[5],0,q[3]===sh?3:undefined);g.add(o)})}
+ win(-1.25,1.52,0);win(1.25,1.52,0);win(2.02,0,Math.PI/2);win(-2.02,0,-Math.PI/2);win(0,-1.52,Math.PI);
+ var fl=paint(8,{roughness:.6}),leaf=std({color:'#3f7d2c'});
+ [-1.25,1.25].forEach(function(x){B(.95,.2,.24,brown,x,.7,1.68);for(var i=0;i&lt;6;i++){S(.09,leaf,x-.36+i*.144,.82,1.68);S(.085,fl,x-.36+i*.144,.91+(i%2)*.05,1.73,8)}});
+ var fe=paint(5,{map:tex(wood),roughness:.6});
+ function picket(x,z){B(.14,.62,.07,fe,x,.31,z,5);add(new T.ConeGeometry(.1,.13,4),fe,x,.68,z,5).rotation.y=Math.PI/4}
+ [-1,1].forEach(function(k){for(var x=.75;x&lt;3.4;x+=.27)picket(k*x,3.4);B(2.65,.08,.05,fe,k*2.05,.4,3.36,5);B(2.65,.08,.05,fe,k*2.05,.16,3.36,5)});
+ for(var i=0;i&lt;5;i++)B(.8,.04,.28,stone,0,.02,2.2+i*.38);
+ B(.3,1.3,.3,brown,-3.2,.65,.3);var cr=paint(6,{map:tex(function(g){noise(g,'#e8e8e8',5000,.3)},2,2),flatShading:true});
+ [[0,1.9,0,.8],[-.5,1.6,.2,.5],[.5,1.65,.1,.5],[0,2.55,0,.55],[.1,1.7,.55,.5],[-.1,1.8,-.55,.5]].forEach(function(q){S(q[3],cr,-3.2+q[0],q[1],.3+q[2],6)});
+ var mb=paint(7,{metalness:.3,roughness:.35});B(.1,.8,.1,brown,2.2,.4,2.5);B(.62,.34,.34,mb,2.2,.95,2.5,7);add(new T.CylinderGeometry(.17,.17,.62,24),mb,2.2,1.12,2.5,7).rotation.z=Math.PI/2;B(.36,.03,.02,std({color:'#222'}),2.2,1,2.69);
+ var at=[[[0,3.35,1.1],[0,3.35,-1.1]],[[.65,2.15,1.6],[2.1,2.2,0],[-2.1,2.2,0],[0,2,-1.6]],[[0,1.2,1.75]],[[1.85,1.45,1.65],[-1.85,1.45,1.65],[2.15,1.45,.6],[-2.15,1.45,-.6]],[[1.2,4.55,-.6]],[[-2,.6,3.5],[2,.6,3.5]],[[-3.2,2.3,1.1]],[[2.2,1.5,2.6]],[[-1.25,.95,1.95],[1.25,.95,1.95]]];
+ var ic=tex(function(g){g.fillStyle='#fff';g.strokeStyle='#54433e';g.lineWidth=14;g.beginPath();g.arc(128,128,116,0,7);g.fill();g.stroke();g.font='130px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('🔊',128,136)});
+ P.forEach(function(p,k){p.at=at[k].map(function(a){return new T.Vector3().fromArray(a)});p.icon=new T.Sprite(new T.SpriteMaterial({map:ic,depthTest:false}));p.icon.userData.part=k;p.icon.renderOrder=9;root.add(p.icon);p.fill(p.color)});
+}
+function setZoom(z){zoom=Math.max(.6,Math.min(2.6,z))}
+function frame(t){
+ if(!box.clientWidth){raf=0;return}raf=requestAnimationFrame(frame);
+ var w=box.clientWidth,h=box.clientHeight,c=R.domElement;if(c._w!==w||c._h!==h){c._w=w;c._h=h;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+ if(!drag&amp;&amp;P.every(function(p){return p.color}))yaw+=.008;
+ var tv=Math.tan(cam.fov*Math.PI/360),d=(Math.max(5/(tv*cam.aspect),3.6/tv)+2.4)/zoom;
+ cam.position.set(0,1.5+Math.sin(pitch)*d,Math.cos(pitch)*d);cam.lookAt(0,1.35,0);root.rotation.y=yaw;root.updateMatrixWorld(true);
+ var u=.5+.5*Math.sin(t/170);
+ P.forEach(function(p){p.mats.forEach(function(m){m.emissive.setRGB(1,.5,0);m.emissiveIntensity=p.on?.1+u*.3:0});
+  var best,bd=1e9;p.at.forEach(function(a){var q=root.localToWorld(V.copy(a)).distanceTo(cam.position);if(q&lt;bd){bd=q;best=a}});
+  p.icon.position.copy(best);p.icon.visible=!p.color;var s=p.on?.48+u*.08:.36;p.icon.scale.set(s,s,1)});
+ R.render(scene,cam);
+}
+function pick(e){var r=R.domElement.getBoundingClientRect(),ray=new T.Raycaster();ray.setFromCamera(new T.Vector2((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2),cam);
+ var hit=ray.intersectObjects(P.filter(function(p){return p.icon.visible}).map(function(p){return p.icon}))[0]||ray.intersectObjects(root.children,true).filter(function(x){return !x.object.isSprite})[0];
+ if(hit&amp;&amp;hit.object.userData.part!==undefined)onPick(hit.object.userData.part)}
+function init(){
+ T=window.THREE;V=new T.Vector3();R=new T.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(window.devicePixelRatio||1,2));R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;box.appendChild(R.domElement);
+ scene=new T.Scene();cam=new T.PerspectiveCamera(32,1.6,.1,200);root=new T.Group();scene.add(root);
+ scene.add(new T.HemisphereLight(0xdfefff,0x7a6a55,.75));var sun=new T.DirectionalLight(0xfff1d6,.8);sun.position.set(5,9,7);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0005;var s=sun.shadow.camera;s.left=s.bottom=-7;s.right=s.top=7;s.updateProjectionMatrix();scene.add(sun);
+ build();
+ var c=R.domElement,pts=new Map(),x0,y0,moved,gap=0;
+ function spread(){var v=Array.from(pts.values());return Math.hypot(v[0][0]-v[1][0],v[0][1]-v[1][1])}
+ c.onpointerdown=function(e){pts.set(e.pointerId,[e.clientX,e.clientY]);c.setPointerCapture(e.pointerId);if(pts.size===1){drag=true;moved=false;x0=e.clientX;y0=e.clientY}else{moved=true;gap=spread()}};
+ c.onpointermove=function(e){var q=pts.get(e.pointerId);if(!q)return;var dx=e.clientX-q[0],dy=e.clientY-q[1];pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size&gt;1){var d=spread();if(gap)setZoom(zoom*d/gap);gap=d;return}
+  if(Math.abs(e.clientX-x0)+Math.abs(e.clientY-y0)&gt;8)moved=true;if(moved){yaw+=dx*.01;pitch=Math.max(.08,Math.min(1.2,pitch+dy*.006))}};
+ c.onpointerup=c.onpointercancel=function(e){if(!pts.delete(e.pointerId)||pts.size)return;if(!moved&amp;&amp;e.type==='pointerup')pick(e);drag=false;gap=0};
+ c.addEventListener('wheel',function(e){e.preventDefault();setZoom(zoom*Math.exp(-e.deltaY*.0015))},{passive:false});
+ var bar=document.createElement('div');bar.className='f1-zoom';[['+',1.25],['−',.8],['⟲',0]].forEach(function(z){var b=document.createElement('button');b.type='button';b.textContent=z[0];b.onclick=function(){if(z[1])setZoom(zoom*z[1]);else{zoom=1;yaw=-.5;pitch=.33}};bar.appendChild(b)});box.appendChild(bar);ready=true;
+}
+return{parts:P,open:function(el,cb){box=el;onPick=cb;yaw=-.5;pitch=.33;zoom=1;if(!ready){try{init()}catch(err){box.textContent='Máy này không hỗ trợ đồ hoạ 3D, hãy chọn map khác.';return}}if(!raf)raf=requestAnimationFrame(frame)}};
+})();
+&lt;/script&gt;
+&lt;script&gt;
 (function(){
 // Game tô màu Rubik: bấm mặt để nghe màu, chọn ô màu để tô
 const cube = document.getElementById('rubikCube');
@@ -7354,15 +7439,17 @@ tmColors.forEach(c =&gt; {
 tm$('tmAgain').addEventListener('click', tmReset);
 Object.values(tmSets).forEach(set =&gt; set.forEach((f, i) =&gt; f.addEventListener('keydown', e =&gt; { if (e.key === 'Enter') tmPick(i); })));
 tmSets.f1 = window.F1.parts;
+tmSets.house = window.HOUSE.parts;
 tmSets.rain.forEach((f, i) =&gt; f.addEventListener('click', () =&gt; tmPick(i)));
 function tmChoose() { tmStop(); if ('speechSynthesis' in window) window.speechSynthesis.cancel(); tm$('tm-ov').classList.add('choose'); }
 function tmOpen(map) {
   tmMap = map; tmFaces = tmSets[map];
-  tm$('cubeStage').hidden = map === 'rain' || map === 'f1'; tm$('tmF1').hidden = map !== 'f1'; tm$('tmRain').hidden = map !== 'rain';
+  tm$('cubeStage').hidden = map === 'rain' || map === 'f1' || map === 'house'; tm$('tmHouse').hidden = map !== 'house'; tm$('tmF1').hidden = map !== 'f1'; tm$('tmRain').hidden = map !== 'rain';
   cube.hidden = map !== 'rubik';
   rotX = -24; rotY = -35; paintCube();
   tm$('tm-ov').classList.remove('choose'); tmReset();
   if (map === 'f1') window.F1.open(tm$('tmF1'), tmPick);
+  if (map === 'house') window.HOUSE.open(tm$('tmHouse'), tmPick);
 }
 document.querySelectorAll('#tmMaps button').forEach(b =&gt; b.addEventListener('click', () =&gt; tmOpen(b.dataset.map)));
 let rotX = -24, rotY = -35, dragging = false, lastX = 0, lastY = 0;
